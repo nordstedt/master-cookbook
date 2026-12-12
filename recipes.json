@@ -1,0 +1,1138 @@
+{
+  "title": "The Master Collection",
+  "recipes": [
+    {
+      "id": 1,
+      "category": "Swedish Classics & Fika",
+      "title": "Brown Butter Swedish Pancakes (Pannkakor)",
+      "yield": "12–14 lacy pancakes",
+      "equipment": "Vitamix, 24 cm skillet",
+      "glaze": "Heath Slate Coupe",
+      "image": "images/part1.png",
+      "gridPos": [
+        0,
+        0
+      ],
+      "ingredients": [
+        {
+          "grams": 55,
+          "item": "Kerrygold Unsalted Butter (browned) + 15 g for pan"
+        },
+        {
+          "grams": 165,
+          "item": "Pasture-Raised Eggs (3 large, room temp)"
+        },
+        {
+          "grams": 600,
+          "item": "Mill-King Whole Milk (divided 300 g + 300 g)"
+        },
+        {
+          "grams": 135,
+          "item": "White Lily Unbleached All-Purpose Flour"
+        },
+        {
+          "grams": 22,
+          "item": "Tahitian Vanilla Sugar"
+        },
+        {
+          "grams": 5,
+          "item": "Sonoma Syrup Vanilla Bean Crush"
+        },
+        {
+          "grams": 3,
+          "item": "Diamond Crystal Kosher Salt"
+        }
+      ],
+      "steps": [
+        "Brown 55 g Kerrygold butter to hazelnut amber; cool slightly.",
+        "In Vitamix, blend eggs, 300 g Mill-King milk, White Lily flour, Tahitian vanilla sugar, Sonoma Syrup Crush, and salt on Speed 3 for 20 sec.",
+        "Stream in remaining 300 g milk and warm brown butter on Speed 2 for 10 sec. Rest batter 30 min.",
+        "Cook 55–60 g ladles over medium-high heat for 60–75 sec per side until lacy and golden."
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Swedish Classics & Fika",
+      "title": "Brown Butter Swedish Sticky Chocolate Cake (Kladdkaka)",
+      "yield": "One 8-inch cake",
+      "equipment": "HIWARE 8-inch pan, Gaggenau Main Oven",
+      "glaze": "Heath Opaque White Coupe",
+      "image": "images/part1.png",
+      "gridPos": [
+        1,
+        0
+      ],
+      "ingredients": [
+        {
+          "grams": 130,
+          "item": "Kerrygold Unsalted Butter (browned, cooled to 45°C) + 10 g for pan"
+        },
+        {
+          "grams": 15,
+          "item": "Demerara Sugar (pan coating)"
+        },
+        {
+          "grams": 240,
+          "item": "Dark Muscovado Sugar"
+        },
+        {
+          "grams": 30,
+          "item": "Tahitian Vanilla Sugar"
+        },
+        {
+          "grams": 110,
+          "item": "Pasture-Raised Eggs (2 large)"
+        },
+        {
+          "grams": 45,
+          "item": "Cacao Barry Extra Brute Cocoa Powder (sifted)"
+        },
+        {
+          "grams": 75,
+          "item": "White Lily All-Purpose Flour"
+        },
+        {
+          "grams": 8,
+          "item": "Sonoma Syrup Vanilla Bean Crush"
+        },
+        {
+          "grams": 2,
+          "item": "Fine Espresso Powder"
+        },
+        {
+          "grams": 3,
+          "item": "Diamond Crystal Kosher Salt + 1.5 g Maldon Flakes (finish)"
+        }
+      ],
+      "steps": [
+        "Preheat Gaggenau Main Oven to Top + Bottom Heat (no fan) at 350°F (175°C), Rack Level 2. Butter HIWARE pan and dust with Demerara sugar.",
+        "Whisk sugars, eggs, Sonoma Syrup Crush, and Diamond Crystal salt gently by hand without incorporating air.",
+        "Fold in sifted cocoa, White Lily flour, and espresso powder, then stir in warm brown butter until glossy.",
+        "Bake 21–22 min until edges set and center wobbles. Cool, chill 2 hours, and finish with Maldon flakes."
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Swedish Classics & Fika",
+      "title": "Brown Butter Pecan Thumbprint Cookies with Raspberry Jam",
+      "yield": "25–26 cookies (25 g each)",
+      "equipment": "Stand Mixer, Gaggenau Main Oven",
+      "glaze": "Heath Redwood Coupe",
+      "image": "images/part1.png",
+      "gridPos": [
+        2,
+        0
+      ],
+      "ingredients": [
+        {
+          "grams": 227,
+          "item": "Kerrygold Unsalted Butter (115 g browned & chilled; 112 g softened)"
+        },
+        {
+          "grams": 50,
+          "item": "Dark Brown Sugar"
+        },
+        {
+          "grams": 50,
+          "item": "Tahitian Vanilla Sugar"
+        },
+        {
+          "grams": 4,
+          "item": "Diamond Crystal Kosher Salt"
+        },
+        {
+          "grams": 5,
+          "item": "Sonoma Syrup Vanilla Bean Crush"
+        },
+        {
+          "grams": 165,
+          "item": "White Lily All-Purpose Flour"
+        },
+        {
+          "grams": 50,
+          "item": "Barton Springs Mill Butler’s Gold Flour"
+        },
+        {
+          "grams": 105,
+          "item": "Toasted Backyard Pecans (finely chopped)"
+        },
+        {
+          "grams": 340,
+          "item": "Raspberries + 115 g Sugar + 15 g Lemon Juice (seedless jam)"
+        }
+      ],
+      "steps": [
+        "Simmer raspberries, sugar, and lemon juice to 105°C; strain through chinois and cool completely.",
+        "Cream both butters, sugars, salt, and vanilla in Stand Mixer on Speed 4 for 2 min. Mix in flours and pecans on Speed 1.",
+        "Portion into 25 g balls, indent centers, chill 30 min, and fill with jam.",
+        "Bake in Gaggenau Main Oven on Top + Bottom Heat at 350°F (175°C), Rack Level 2, for 14–16 min."
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Swedish Classics & Fika",
+      "title": "Saffron & Quark Buns (Lussekatter)",
+      "yield": "16 buns",
+      "equipment": "Stand Mixer, Gaggenau Combi-Steam Oven",
+      "glaze": "Heath Moonstone Coupe",
+      "image": "images/part1.png",
+      "gridPos": [
+        0,
+        1
+      ],
+      "ingredients": [
+        {
+          "grams": 1,
+          "item": "ISO Category 1 Saffron Threads (ground with 10 g sugar, bloomed in 15 g water)"
+        },
+        {
+          "grams": 250,
+          "item": "Mill-King Whole Milk (warmed to 37°C)"
+        },
+        {
+          "grams": 125,
+          "item": "European Full-Fat Quark"
+        },
+        {
+          "grams": 7,
+          "item": "SAF Instant Yeast"
+        },
+        {
+          "grams": 115,
+          "item": "Granulated Sugar (95 g) + Tahitian Vanilla Sugar (20 g)"
+        },
+        {
+          "grams": 500,
+          "item": "White Lily AP Flour (350 g) + Bread Flour (150 g)"
+        },
+        {
+          "grams": 6,
+          "item": "Diamond Crystal Kosher Salt"
+        },
+        {
+          "grams": 115,
+          "item": "Kerrygold Unsalted Butter (room temp, cubed)"
+        },
+        {
+          "grams": 55,
+          "item": "Beaten Egg (1 large) + 32 soaked golden raisins + pearl sugar"
+        }
+      ],
+      "steps": [
+        "Knead milk, quark, saffron infusion, yeast, sugars, flours, and salt in Stand Mixer on Speed 2 for 6 min. Add Kerrygold butter gradually and knead 6 min more.",
+        "Proof in Gaggenau Combi-Steam Oven on Dough Proving (100°F / 38°C) for 45 min.",
+        "Shape into 55 g S-scrolls, add raisins, proof 30 min, and brush with egg wash.",
+        "Bake on Combi-Steam at 410°F (210°C) with 30% Humidity for 9–11 min."
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Swedish Classics & Fika",
+      "title": "Cardamom & Vanilla Cream Buns (Semlor)",
+      "yield": "12 buns",
+      "equipment": "Stand Mixer, Vitamix, Gaggenau Combi-Steam Oven",
+      "glaze": "Heath Slate Coupe",
+      "image": "images/part1.png",
+      "gridPos": [
+        1,
+        1
+      ],
+      "ingredients": [
+        {
+          "grams": 250,
+          "item": "Mill-King Whole Milk + 45 g for almond paste"
+        },
+        {
+          "grams": 7,
+          "item": "SAF Instant Yeast"
+        },
+        {
+          "grams": 8,
+          "item": "Freshly Ground Green Cardamom Seeds"
+        },
+        {
+          "grams": 75,
+          "item": "Granulated Sugar + 120 g for almond paste"
+        },
+        {
+          "grams": 450,
+          "item": "White Lily AP Flour (300 g) + Bread Flour (150 g)"
+        },
+        {
+          "grams": 5,
+          "item": "Diamond Crystal Kosher Salt"
+        },
+        {
+          "grams": 85,
+          "item": "Kerrygold Unsalted Butter (softened)"
+        },
+        {
+          "grams": 150,
+          "item": "Roasted Blanched Almonds + 60 g bun crumb + 1 g bitter almond extract"
+        },
+        {
+          "grams": 400,
+          "item": "Heavy Cream + 25 g Tahitian Vanilla Sugar + 5 g Sonoma Syrup Crush"
+        }
+      ],
+      "steps": [
+        "Knead bun dough in Stand Mixer 10 min; proof in Gaggenau Combi-Steam (100°F) for 45 min. Shape 75 g boules and proof 35 min.",
+        "Bake at 400°F (205°C) with 30% Steam for 10–12 min.",
+        "Cut tops off cooled buns, scoop 60 g crumb, and pulse with roasted almonds, sugar, milk, and extract in Vitamix.",
+        "Pipe almond paste into buns, top with whipped Chantilly cream, replace lids, and dust with powdered sugar."
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Swedish Classics & Fika",
+      "title": "Fru Fanny’s Crisp Gingerbread Cookies (Pepparkakor)",
+      "yield": "~60 thin cookies",
+      "equipment": "Hand Mixer, Gaggenau Main Oven",
+      "glaze": "Heath Opaque White Coupe",
+      "image": "images/part1.png",
+      "gridPos": [
+        2,
+        1
+      ],
+      "ingredients": [
+        {
+          "grams": 150,
+          "item": "Kerrygold Unsalted Butter (gently melted, cooled)"
+        },
+        {
+          "grams": 140,
+          "item": "Swedish Light Syrup (Ljus Sirap)"
+        },
+        {
+          "grams": 170,
+          "item": "Granulated Sugar"
+        },
+        {
+          "grams": 100,
+          "item": "Heavy Whipping Cream (softly whipped with Hand Mixer)"
+        },
+        {
+          "grams": 20,
+          "item": "Ground Ginger (8 g), Ceylon Cinnamon (8 g), Ground Cloves (4 g)"
+        },
+        {
+          "grams": 6,
+          "item": "Baking Soda"
+        },
+        {
+          "grams": 450,
+          "item": "White Lily All-Purpose Flour"
+        },
+        {
+          "grams": 3,
+          "item": "Diamond Crystal Kosher Salt"
+        }
+      ],
+      "steps": [
+        "Whisk melted Kerrygold butter, syrup, sugar, spices, salt, and baking soda. Fold in softly whipped cream, then work in White Lily flour.",
+        "Wrap and chill dough 24 hours; roll to 1.5 mm thickness on parchment.",
+        "Bake in Gaggenau Main Oven on Convection (Hot Air) at 350°F (175°C) for 5–7 min until mahogany and crisp."
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Swedish Classics & Fika",
+      "title": "Swedish Chocolate-Vanilla Marble Cake (Tigerkaka)",
+      "yield": "One 9×5-inch loaf",
+      "equipment": "Stand Mixer, Gaggenau Main Oven",
+      "glaze": "Heath Linen Coupe",
+      "image": "images/part1.png",
+      "gridPos": [
+        0,
+        2
+      ],
+      "ingredients": [
+        {
+          "grams": 200,
+          "item": "Kerrygold Unsalted Butter (room temp)"
+        },
+        {
+          "grams": 260,
+          "item": "Granulated Sugar (225 g) + Tahitian Vanilla Sugar (35 g)"
+        },
+        {
+          "grams": 165,
+          "item": "Pasture-Raised Eggs (3 large)"
+        },
+        {
+          "grams": 240,
+          "item": "White Lily All-Purpose Flour"
+        },
+        {
+          "grams": 8,
+          "item": "Baking Powder + 3 g Diamond Crystal Kosher Salt"
+        },
+        {
+          "grams": 130,
+          "item": "Mill-King Whole Milk (100 g batter + 30 g cocoa swirl)"
+        },
+        {
+          "grams": 25,
+          "item": "Cacao Barry Extra Brute Cocoa + 5 g Sonoma Syrup Vanilla Bean Crush"
+        }
+      ],
+      "steps": [
+        "Cream Kerrygold butter and sugars in Stand Mixer on Speed 6 for 4 min. Beat in eggs one at a time, then alternate flour/baking powder/salt and 100 g milk.",
+        "Mix cocoa, 30 g milk, and Sonoma Syrup Crush into one-third of batter; marble into a buttered, breadcrumb-dusted loaf pan.",
+        "Bake in Gaggenau Main Oven on Top + Bottom Heat at 340°F (170°C), Rack Level 2, for 45–50 min."
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Swedish Classics & Fika",
+      "title": "Swedish Rhubarb & Cardamom Crumble (Rabarberpaj)",
+      "yield": "6–8 servings",
+      "equipment": "Gaggenau Main Oven",
+      "glaze": "Heath Redwood Ramekin",
+      "image": "images/part1.png",
+      "gridPos": [
+        1,
+        2
+      ],
+      "ingredients": [
+        {
+          "grams": 600,
+          "item": "Fresh Red Rhubarb (1.5 cm pieces)"
+        },
+        {
+          "grams": 90,
+          "item": "Granulated Sugar + 18 g Potato Starch + 5 g Sonoma Syrup Crush"
+        },
+        {
+          "grams": 150,
+          "item": "Cold Kerrygold Unsalted Butter (cubed)"
+        },
+        {
+          "grams": 120,
+          "item": "Rolled Oats + 95 g White Lily All-Purpose Flour"
+        },
+        {
+          "grams": 105,
+          "item": "Dark Muscovado Sugar (85 g) + Tahitian Vanilla Sugar (20 g)"
+        },
+        {
+          "grams": 3,
+          "item": "Freshly Crushed Cardamom + 2.5 g Maldon Sea Salt Flakes"
+        }
+      ],
+      "steps": [
+        "Toss rhubarb with granulated sugar, potato starch, and Sonoma Syrup Crush in baking dish.",
+        "Rub cold Kerrygold butter into oats, White Lily flour, sugars, cardamom, and Maldon salt until coarse pebbles form; scatter over rhubarb.",
+        "Bake in Gaggenau Main Oven on Convection + Bottom Heat at 375°F (190°C) for 32–36 min."
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Swedish Classics & Fika",
+      "title": "Swedish Vanilla Custard Sauce (Vaniljsås)",
+      "yield": "~450 g sauce",
+      "equipment": "Hand Mixer, Saucepan",
+      "glaze": "Heath Moonstone Pitcher",
+      "image": "images/part1.png",
+      "gridPos": [
+        2,
+        2
+      ],
+      "ingredients": [
+        {
+          "grams": 250,
+          "item": "Mill-King Whole Milk"
+        },
+        {
+          "grams": 75,
+          "item": "Pasture-Raised Egg Yolks (4 large)"
+        },
+        {
+          "grams": 35,
+          "item": "Tahitian Vanilla Sugar"
+        },
+        {
+          "grams": 8,
+          "item": "Sonoma Syrup Vanilla Bean Crush"
+        },
+        {
+          "grams": 12,
+          "item": "Potato Starch + 1 g Diamond Crystal Kosher Salt"
+        },
+        {
+          "grams": 150,
+          "item": "Heavy Whipping Cream (softly whipped with Hand Mixer)"
+        }
+      ],
+      "steps": [
+        "Whisk yolks, Tahitian vanilla sugar, potato starch, and salt. Temper with scalded Mill-King milk and Sonoma Syrup Crush.",
+        "Cook over medium-low heat to 82°C (180°F) until thickened; chill to 4°C with plastic wrap on surface.",
+        "Fold in softly whipped cream just before serving."
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Confectionery, Breads & Pizza",
+      "title": "Brown Butter & Dark Muscovado Banana Nut Bread",
+      "yield": "One 9×5-inch loaf",
+      "equipment": "Stand Mixer, Gaggenau Main Oven",
+      "glaze": "Heath Moonstone Coupe",
+      "image": "images/part2.png",
+      "gridPos": [
+        0,
+        0
+      ],
+      "ingredients": [
+        {
+          "grams": 380,
+          "item": "Overripe Bananas (mashed)"
+        },
+        {
+          "grams": 115,
+          "item": "Kerrygold Unsalted Butter (browned, cooled to 40°C)"
+        },
+        {
+          "grams": 165,
+          "item": "Dark Muscovado Sugar (140 g) + Tahitian Vanilla Sugar (25 g)"
+        },
+        {
+          "grams": 110,
+          "item": "Pasture-Raised Eggs (2 large) + 60 g Crème Fraîche"
+        },
+        {
+          "grams": 8,
+          "item": "Sonoma Syrup Vanilla Bean Crush"
+        },
+        {
+          "grams": 225,
+          "item": "White Lily AP Flour (125 g) + Barton Springs Butler’s Gold (100 g)"
+        },
+        {
+          "grams": 5,
+          "item": "Baking Soda + 4 g Diamond Crystal Salt + 3 g Ceylon Cinnamon"
+        },
+        {
+          "grams": 110,
+          "item": "Toasted Backyard Pecans + 15 g Demerara Sugar (crust)"
+        }
+      ],
+      "steps": [
+        "Whisk bananas, brown butter, sugars, eggs, crème fraîche, and Sonoma Syrup Crush. Fold in sifted flours, baking soda, salt, cinnamon, and pecans.",
+        "Transfer to lined loaf pan, top with Demerara sugar, and score down the center.",
+        "Bake in Gaggenau Main Oven on Top + Bottom Heat at 350°F (175°C), Rack Level 2, for 52–58 min (96°C internal)."
+      ]
+    },
+    {
+      "id": 11,
+      "category": "Confectionery, Breads & Pizza",
+      "title": "Ultra-Moist Spiced Pumpkin Bread",
+      "yield": "One 9×5-inch loaf",
+      "equipment": "Hand Mixer, Gaggenau Main Oven",
+      "glaze": "Heath Redwood Coupe",
+      "image": "images/part2.png",
+      "gridPos": [
+        1,
+        0
+      ],
+      "ingredients": [
+        {
+          "grams": 425,
+          "item": "100% Pure Pumpkin Purée"
+        },
+        {
+          "grams": 85,
+          "item": "Kerrygold Unsalted Butter (browned) + 55 g Neutral Oil"
+        },
+        {
+          "grams": 210,
+          "item": "Dark Brown Sugar (180 g) + Tahitian Vanilla Sugar (30 g)"
+        },
+        {
+          "grams": 110,
+          "item": "Pasture-Raised Eggs (2 large)"
+        },
+        {
+          "grams": 230,
+          "item": "White Lily AP Flour (115 g) + Barton Springs Butler’s Gold (115 g)"
+        },
+        {
+          "grams": 8,
+          "item": "Baking Soda (5 g) + Baking Powder (3 g) + 4 g Diamond Crystal Salt"
+        },
+        {
+          "grams": 12,
+          "item": "Cinnamon (6 g), Ginger (3 g), Fresh Nutmeg (2 g), Cloves (1 g)"
+        }
+      ],
+      "steps": [
+        "Beat pumpkin, brown butter, oil, sugars, and eggs with Hand Mixer for 1 min. Fold in dry ingredients until just combined.",
+        "Bake in Gaggenau Main Oven on Top + Bottom Heat at 350°F (175°C), Rack Level 2, for 55–60 min."
+      ]
+    },
+    {
+      "id": 12,
+      "category": "Confectionery, Breads & Pizza",
+      "title": "Double-Butter Gooey Brown Butter Rice Krispie Treats",
+      "yield": "16 squares (9×13-inch pan)",
+      "equipment": "Heavy Dutch Oven",
+      "glaze": "Heath Slate Coupe",
+      "image": "images/part2.png",
+      "gridPos": [
+        2,
+        0
+      ],
+      "ingredients": [
+        {
+          "grams": 170,
+          "item": "Kerrygold Unsalted Butter (browned until nutty)"
+        },
+        {
+          "grams": 450,
+          "item": "Mini Marshmallows (375 g melted + 75 g folded in whole)"
+        },
+        {
+          "grams": 8,
+          "item": "Sonoma Syrup Vanilla Bean Crush"
+        },
+        {
+          "grams": 4,
+          "item": "Diamond Crystal Kosher Salt + 2 g Maldon Sea Salt Flakes"
+        },
+        {
+          "grams": 210,
+          "item": "Kellogg’s Rice Krispies Cereal (7.5 cups)"
+        }
+      ],
+      "steps": [
+        "Brown Kerrygold butter over medium heat. Reduce to lowest heat, add 375 g marshmallows, and stir until 90% melted.",
+        "Off heat, stir in Sonoma Syrup Crush and Diamond Crystal salt; fold in Rice Krispies and remaining 75 g marshmallows.",
+        "Press gently into buttered 9×13 pan, top with Maldon flakes, and cool 1 hour."
+      ]
+    },
+    {
+      "id": 13,
+      "category": "Confectionery, Breads & Pizza",
+      "title": "48-Hour Cold-Fermented Neapolitan Pizza Dough & Raw Sauce",
+      "yield": "Four 250 g dough balls (four 12-inch pizzas)",
+      "equipment": "Stand Mixer, Ooni Koda 2",
+      "glaze": "Heath Opaque White Platter",
+      "image": "images/part2.png",
+      "gridPos": [
+        0,
+        1
+      ],
+      "ingredients": [
+        {
+          "grams": 590,
+          "item": "Caputo Pizzeria Tipo 00 Flour"
+        },
+        {
+          "grams": 384,
+          "item": "Filtered Water (20°C — 65% hydration)"
+        },
+        {
+          "grams": 16,
+          "item": "Fine Sea Salt + 1.2 g SAF Instant Yeast"
+        },
+        {
+          "grams": 400,
+          "item": "San Marzano DOP Tomatoes (hand-crushed, drained) + 4 g salt + 10 g EVOO"
+        },
+        {
+          "grams": 260,
+          "item": "Drained Fior di Latte Mozzarella + Fresh Basil"
+        }
+      ],
+      "steps": [
+        "Dissolve yeast in water in Stand Mixer bowl; knead in flour 4 min on Speed 2, then add salt and knead 5 min more.",
+        "Divide into four 250 g tight balls; cold-ferment at 3°C for 48 hours. Temper 2 hours at room temp.",
+        "Preheat Ooni Koda 2 stone to 850°F–900°F. Top stretched dough with raw sauce, fior di latte, and basil; bake 60–75 sec."
+      ]
+    },
+    {
+      "id": 14,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Classic Swedish Meatballs (Julköttbullar)",
+      "yield": "~45 meatballs (20 g each)",
+      "equipment": "Stand Mixer, Gaggenau Combi-Steam + Skillet",
+      "glaze": "Heath Moonstone Coupe",
+      "image": "images/part2.png",
+      "gridPos": [
+        1,
+        1
+      ],
+      "ingredients": [
+        {
+          "grams": 700,
+          "item": "80/20 Ground Chuck (450 g) + Ground Heritage Pork (250 g)"
+        },
+        {
+          "grams": 60,
+          "item": "Panko Breadcrumbs + 100 g Mill-King Whole Milk + 50 g Heavy Cream"
+        },
+        {
+          "grams": 120,
+          "item": "Finely Grated Yellow Onion (sautéed in 20 g Kerrygold butter)"
+        },
+        {
+          "grams": 38,
+          "item": "Pasture-Raised Egg Yolks (2 yolks)"
+        },
+        {
+          "grams": 10,
+          "item": "Diamond Crystal Salt + 2.5 g White Pepper + 2 g Allspice"
+        },
+        {
+          "grams": 45,
+          "item": "Kerrygold Unsalted Butter (for browning)"
+        }
+      ],
+      "steps": [
+        "Soak panko in Mill-King milk and cream 10 min. Mix all ingredients in Stand Mixer on Speed 2 for 60 sec.",
+        "Roll 20 g meatballs; steam in Gaggenau Combi-Steam at 212°F (100°C) / 100% Humidity for 7 min.",
+        "Sear in foaming Kerrygold butter for 2 min until deeply browned."
+      ]
+    },
+    {
+      "id": 15,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Brown Butter Cream Sauce (Gräddsås) & Rårörda Lingon",
+      "yield": "400 g sauce + 350 g lingonberries",
+      "equipment": "Saucepan",
+      "glaze": "Heath Slate Gravy Boat & Pinch Bowl",
+      "image": "images/part2.png",
+      "gridPos": [
+        2,
+        1
+      ],
+      "ingredients": [
+        {
+          "grams": 40,
+          "item": "Kerrygold Unsalted Butter (browned) + 22 g White Lily AP Flour"
+        },
+        {
+          "grams": 250,
+          "item": "Rich Beef Stock + 120 g Heavy Whipping Cream"
+        },
+        {
+          "grams": 18,
+          "item": "Swedish Blackcurrant Jelly + 8 g Soy Sauce + 1 g White Pepper"
+        },
+        {
+          "grams": 250,
+          "item": "Frozen Wild Swedish Lingonberries + 100 g Granulated Sugar"
+        }
+      ],
+      "steps": [
+        "Whisk White Lily flour into browned Kerrygold butter; whisk in stock, cream, blackcurrant jelly, soy sauce, and white pepper. Simmer 8 min.",
+        "Stir frozen lingonberries and sugar together until dissolved without cooking."
+      ]
+    },
+    {
+      "id": 16,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Poached Christmas Ham with Calvados-Mustard Crust (Julskinka)",
+      "yield": "2.5–3 kg boneless cured ham",
+      "equipment": "Gaggenau Combi-Steam & Main Oven",
+      "glaze": "Heath Opaque White Coupe",
+      "image": "images/part2.png",
+      "gridPos": [
+        0,
+        2
+      ],
+      "ingredients": [
+        {
+          "grams": 2750,
+          "item": "Raw Cured Boneless Pork Ham (Rimmat Skinkinnanlår) + aromatics"
+        },
+        {
+          "grams": 45,
+          "item": "Kerrygold Unsalted Butter (browned) + 60 g Slotts Senap Mustard"
+        },
+        {
+          "grams": 20,
+          "item": "Calvados + 38 g Egg Yolks (2 yolks) + 25 g Dark Muscovado Sugar"
+        },
+        {
+          "grams": 65,
+          "item": "Ströbröd Breadcrumbs toasted in 15 g browned Kerrygold + 1.5 g Maldon salt"
+        }
+      ],
+      "steps": [
+        "Steam ham in Gaggenau Combi-Steam at 185°F (85°C) / 100% Humidity using core probe to 158°F (70°C).",
+        "Brush fat cap with Calvados-mustard glaze and press brown-butter toasted ströbröd on top.",
+        "Crisp in Gaggenau Main Oven on Convection Grill at 425°F (220°C) for 8–10 min."
+      ]
+    },
+    {
+      "id": 17,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Classic Pickled Herring (Inlagd Sill)",
+      "yield": "600 g herring",
+      "equipment": "Saucepan, Glass Jar",
+      "glaze": "Heath Linen Bowl",
+      "image": "images/part2.png",
+      "gridPos": [
+        1,
+        2
+      ],
+      "ingredients": [
+        {
+          "grams": 600,
+          "item": "Salted Matjes or Whole Herring Fillets (soaked 4 hours, sliced 2 cm)"
+        },
+        {
+          "grams": 100,
+          "item": "12% Swedish Ättiksprit + 200 g Granulated Sugar + 300 g Water"
+        },
+        {
+          "grams": 140,
+          "item": "Sliced Red Onion (80 g) + Carrot Coins (60 g) + 15 g Fresh Dill + Allspice"
+        }
+      ],
+      "steps": [
+        "Boil 1-2-3 pickling brine; chill completely to 4°C.",
+        "Layer drained herring with onion, carrot, dill, and spices in sterilized jar; submerge in cold brine and cure 48 hours."
+      ]
+    },
+    {
+      "id": 18,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Mustard & Dill Cured Salmon (Gravlax) with Hovmästarsås",
+      "yield": "1 kg salmon",
+      "equipment": "Vacuum Sealer or Weighted Dish",
+      "glaze": "Heath Slate Coupe",
+      "image": "images/part2.png",
+      "gridPos": [
+        2,
+        2
+      ],
+      "ingredients": [
+        {
+          "grams": 1000,
+          "item": "Center-Cut Sashimi-Grade Salmon (skin-on, pin-boned)"
+        },
+        {
+          "grams": 45,
+          "item": "Diamond Crystal Salt + 45 g Sugar + 6 g White Pepper + 60 g Dill + 15 g Aquavit"
+        },
+        {
+          "grams": 100,
+          "item": "Swedish Sweet Mustard (75 g) + Dijon (25 g) + 30 g Sugar + 20 g Vinegar"
+        },
+        {
+          "grams": 120,
+          "item": "Neutral Grapeseed Oil + 25 g Finely Chopped Dill (Hovmästarsås)"
+        }
+      ],
+      "steps": [
+        "Rub salmon with aquavit, pack with cure mixture, wrap tightly, and cure under weight at 3°C for 48 hours, flipping every 12 hours.",
+        "Whisk mustards, sugar, and vinegar; slowly emulsify in grapeseed oil and fold in dill."
+      ]
+    },
+    {
+      "id": 19,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Creamy Anchovy & Potato Gratin (Janssons Frestelse)",
+      "yield": "6–8 servings",
+      "equipment": "Gaggenau Main Oven",
+      "glaze": "Heath Redwood Baking Dish",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 900,
+          "item": "Yukon Gold Potatoes (4 mm matchsticks, unwashed)"
+        },
+        {
+          "grams": 250,
+          "item": "Yellow Onions (sliced, sautéed golden in 30 g Kerrygold butter)"
+        },
+        {
+          "grams": 150,
+          "item": "Swedish Ansjovis Fillets + 30 g reserved brine"
+        },
+        {
+          "grams": 450,
+          "item": "Heavy Cream (350 g) + Mill-King Whole Milk (100 g) + 1.5 g White Pepper"
+        },
+        {
+          "grams": 25,
+          "item": "Ströbröd Breadcrumbs + 25 g Cold Kerrygold Butter (dotted)"
+        }
+      ],
+      "steps": [
+        "Layer potatoes, caramelized onions, and ansjovis in buttered gratin dish; pour cream, milk, and brine over top.",
+        "Top with breadcrumbs and butter; bake in Gaggenau Main Oven on Convection + Bottom Heat at 375°F (190°C) for 45–50 min."
+      ]
+    },
+    {
+      "id": 20,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Swedish Beef & Potato Hash (Biff Rydberg)",
+      "yield": "4 servings",
+      "equipment": "Two Heavy Skillets",
+      "glaze": "Heath Slate Coupe",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 600,
+          "item": "Prime Beef Tenderloin (2 cm cubes)"
+        },
+        {
+          "grams": 650,
+          "item": "Yukon Gold Potatoes (2 cm cubes) + 300 g Yellow Onions (2 cm dice)"
+        },
+        {
+          "grams": 75,
+          "item": "Kerrygold Unsalted Butter (divided) + 30 g Neutral Oil"
+        },
+        {
+          "grams": 76,
+          "item": "Pasture-Raised Egg Yolks (4 yolks in shells)"
+        },
+        {
+          "grams": 150,
+          "item": "Softly Whipped Cream + 20 g Dijon + 15 g Fresh Horseradish + 3 g Maldon"
+        }
+      ],
+      "steps": [
+        "Crisp potatoes in oil and 30 g Kerrygold butter (18 min); caramelize onions in 20 g butter (15 min).",
+        "Sear beef tenderloin in 25 g brown butter for 90 sec. Plate in parallel rows with egg yolks, horseradish, and mustard cream."
+      ]
+    },
+    {
+      "id": 21,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Potato Pancakes with Crispy Pork Belly (Raggmunk med Fläsk)",
+      "yield": "10 pancakes (4 servings)",
+      "equipment": "Heavy Cast-Iron Skillet",
+      "glaze": "Heath Moonstone Coupe",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 450,
+          "item": "Thick-Cut Smoked Pork Belly (Rimmat Sidfläsk)"
+        },
+        {
+          "grams": 120,
+          "item": "White Lily All-Purpose Flour + 300 g Mill-King Whole Milk + 55 g Egg"
+        },
+        {
+          "grams": 600,
+          "item": "Russet Potatoes (finely grated & squeezed dry)"
+        },
+        {
+          "grams": 6,
+          "item": "Diamond Crystal Kosher Salt + 40 g Kerrygold Unsalted Butter"
+        }
+      ],
+      "steps": [
+        "Whisk White Lily flour, Mill-King milk, egg, and salt; fold in squeezed grated potatoes immediately.",
+        "Crisp pork belly in skillet; fry 80 g potato batter ladles in pork fat and Kerrygold butter 3 min per side."
+      ]
+    },
+    {
+      "id": 22,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Spiced Malted Rye Christmas Bread (Vörtbröd)",
+      "yield": "2 loaves",
+      "equipment": "Stand Mixer, Gaggenau Combi-Steam Oven",
+      "glaze": "Heath Opaque White Coupe",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 700,
+          "item": "Dark Rye (250 g) + Bread Flour (350 g) + White Lily AP Flour (100 g)"
+        },
+        {
+          "grams": 400,
+          "item": "Dark Porter Beer (300 g) + Mill-King Whole Milk (100 g)"
+        },
+        {
+          "grams": 110,
+          "item": "Dark Muscovado Sugar (60 g) + Swedish Dark Syrup (50 g)"
+        },
+        {
+          "grams": 60,
+          "item": "Kerrygold Unsalted Butter + 10 g SAF Yeast + 10 g Diamond Crystal Salt"
+        },
+        {
+          "grams": 15,
+          "item": "Bitter Orange Peel (6 g), Ginger (4 g), Cardamom (3 g), Cloves (2 g)"
+        }
+      ],
+      "steps": [
+        "Knead all ingredients in Stand Mixer on Speed 2 for 10 min; proof in Gaggenau Combi-Steam (100°F) for 50 min.",
+        "Shape 2 oval loaves, proof 35 min, bake at 400°F with 60% Steam for 10 min, then 0% Steam at 375°F for 22 min."
+      ]
+    },
+    {
+      "id": 23,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Nordic Seeded Rye Crispbread (Fröknäcke)",
+      "yield": "2 sheet pans",
+      "equipment": "Gaggenau Main Oven",
+      "glaze": "Heath Slate Coupe",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 170,
+          "item": "Whole Rye Flour (120 g) + Cornmeal/Polenta (50 g)"
+        },
+        {
+          "grams": 255,
+          "item": "Sesame (80 g), Flax (50 g), Sunflower (60 g), Pepitas (50 g), Poppy (15 g)"
+        },
+        {
+          "grams": 8,
+          "item": "Crushed Toasted Fennel (4 g) + Caraway (4 g)"
+        },
+        {
+          "grams": 65,
+          "item": "Cold-Pressed Rapeseed Oil + 250 g Boiling Water + 6 g Maldon Salt"
+        }
+      ],
+      "steps": [
+        "Stir boiling water and oil into dry ingredients; rest 15 min until gelled.",
+        "Spread 2 mm thin between parchment, score rectangles, top with Maldon salt, and bake on Convection at 300°F (150°C) for 45–50 min."
+      ]
+    },
+    {
+      "id": 24,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Brown-Butter Gubbröra (Anchovy, Egg & Dill Salad)",
+      "yield": "350 g spread",
+      "equipment": "Mixing Bowl",
+      "glaze": "Heath Moonstone Coupe",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 150,
+          "item": "Chopped Swedish Ansjovis Fillets"
+        },
+        {
+          "grams": 220,
+          "item": "4 Hard-Boiled Pasture-Raised Eggs (finely diced)"
+        },
+        {
+          "grams": 75,
+          "item": "Red Onion (30 g) + Fresh Dill (25 g) + Chives (20 g)"
+        },
+        {
+          "grams": 40,
+          "item": "Crème Fraîche + 25 g Browned Kerrygold Butter (cooled) + White Pepper"
+        }
+      ],
+      "steps": [
+        "Fold ansjovis, diced eggs, herbs, red onion, crème fraîche, and cooled brown butter together gently; season with white pepper.",
+        "Serve piled onto crisp Fröknäcke."
+      ]
+    },
+    {
+      "id": 25,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Whipped Goat Färskost with Lingonberry Gastrique",
+      "yield": "350 g spread",
+      "equipment": "Stand Mixer (whisk)",
+      "glaze": "Heath Opaque White Shallow Bowl",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 225,
+          "item": "Fresh Chèvre Goat Cheese + 75 g Crème Fraîche + 2 g Diamond Crystal Salt"
+        },
+        {
+          "grams": 100,
+          "item": "Lingonberries + 40 g Sugar + 25 g Apple Cider Vinegar (gastrique)"
+        }
+      ],
+      "steps": [
+        "Whip chèvre, crème fraîche, and salt in Stand Mixer until light and airy.",
+        "Simmer lingonberries, sugar, and vinegar to a glossy syrup; cool and swirl into whipped cheese."
+      ]
+    },
+    {
+      "id": 26,
+      "category": "Savory Husmanskost & Spreads",
+      "title": "Smoked Beet Tartare & Hand-Peeled Shrimp Toast Skagen",
+      "yield": "4–6 tasting portions",
+      "equipment": "Gaggenau Combi-Steam, Heavy Skillet",
+      "glaze": "Heath Slate & Moonstone Coupes",
+      "image": "images/part3.png",
+      "gridPos": [],
+      "ingredients": [
+        {
+          "grams": 400,
+          "item": "Steamed Red & Golden Beets (3 mm brunoise) + 20 g Capers + 25 g Cornichons"
+        },
+        {
+          "grams": 100,
+          "item": "Crème Fraîche + 18 g Fresh Horseradish + 5 g Lemon Juice (beet topping)"
+        },
+        {
+          "grams": 350,
+          "item": "Wild Cold-Water Shrimp (peeled, chopped) + 65 g Mayo + 45 g Crème Fraîche"
+        },
+        {
+          "grams": 40,
+          "item": "Kerrygold Unsalted Butter (frying 4–6 brioche slices) + 60 g Kalix Löjrom"
+        }
+      ],
+      "steps": [
+        "Steam beets in Gaggenau Combi-Steam at 212°F (40 min), dice, toss with capers, cornichons, shallot, rapeseed oil, Dijon, and Maldon; top with horseradish cream.",
+        "Fold shrimp with mayo, crème fraîche, dill, red onion, horseradish, and lemon. Spoon onto Kerrygold-fried brioche and crown with Kalix Löjrom."
+      ]
+    }
+  ],
+  "austinSourcing": [
+    {
+      "store": "Central Market (North Lamar / Westgate)",
+      "items": "Mill-King Whole Milk, Kerrygold Unsalted Butter, crème fraîche, European quark, Burlap & Barrel spices, Cacao Barry/Valrhona cocoa, Maldon & Diamond Crystal salts, San Marzano DOP tomatoes, fresh rhubarb, sashimi salmon, Kalix Löjrom."
+    },
+    {
+      "store": "Phoenicia Bakery & Deli (South Lamar / Burnet)",
+      "items": "Swedish Ansjovis, Inlagd Sill, Slotts Senap mustard, Swedish ljus & mörk sirap, pearl sugar, bitter orange peel, lingonberry preserves."
+    },
+    {
+      "store": "Barton Springs Mill (Dripping Springs / Farmers' Markets)",
+      "items": "Fresh-milled Butler’s Gold wheat flour and stone-ground dark rye flour."
+    },
+    {
+      "store": "H-E-B (South Congress / Mueller / Westlake)",
+      "items": "White Lily Unbleached All-Purpose Flour, frozen wild lingonberries, pasture-raised heirloom eggs."
+    },
+    {
+      "store": "Online / Specialty Pantry",
+      "items": "Tahitian Gold Co. Tahitian vanilla sugar, Sonoma Syrup Co. Vanilla Bean Crush, ISO Category 1 saffron threads."
+    }
+  ],
+  "julbordPlan": [
+    {
+      "day": "Day -4 (4 Days Out)",
+      "tasks": "Bake Pepparkakor (#6) and Fröknäcke (#23). Mix and chill Pecan Thumbprint dough and seedless raspberry jam (#3)."
+    },
+    {
+      "day": "Day -3 (3 Days Out)",
+      "tasks": "Cure Gravlax (#18) and Inlagd Sill (#17). Bake Vörtbröd (#22) and wrap tightly."
+    },
+    {
+      "day": "Day -2 (2 Days Out)",
+      "tasks": "Steam-poach Julskinka (#16) in Gaggenau Combi-Steam. Steam-set Julköttbullar (#14). Steam beets for Tartare (#26); whip Goat Färskost (#25). Bake Kladdkaka (#2) and Pecan Thumbprints (#3)."
+    },
+    {
+      "day": "Day -1 (1 Day Out)",
+      "tasks": "Finish 48-hr Gravlax cure and whisk Hovmästarsås (#18). Assemble Janssons Frestelse (#19) unbaked. Make Vaniljsås (#9) and Gräddsås (#15) bases. Fold Gubbröra (#24) and Toast Skagen shrimp salad (#26)."
+    },
+    {
+      "day": "Day 0 (Feast Day)",
+      "tasks": "T-3h: Glaze & crust Julskinka (425°F Convection Grill, 8–10 min). T-1.5h: Slice Gravlax; plate cold dishes. T-1h: Bake Janssons Frestelse (375°F, 45–50 min). T-25m: Brown Julköttbullar in Kerrygold butter, reheat Gräddsås, fry brioche for Toast Skagen and top with Löjrom."
+    }
+  ]
+}
