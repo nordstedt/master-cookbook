@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Master Collection — Nordic &amp; Artisan Cookbook</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #1f1d1a;
+      --muted: #6b655e;
+      --accent: #8c3b2b;
+      --slate: #2f353b;
+      --border: #e6e0d6;
+      --highlight: #fff6e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--slate);
+      color: #f7f4ef;
+      padding: 2rem 1.25rem;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+    header h1 {
+      margin: 0 0 0.35rem;
+      font-family: Georgia, serif;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      font-size: 1.95rem;
+    }
+    header p {
+      margin: 0;
+      color: #d3cdc4;
+      font-size: 0.92rem;
+    }
+    .toolbar {
+      max-width: 1080px;
+      margin: 1.25rem auto;
+      padding: 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .search-box {
+      padding: 0.5rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      min-width: 240px;
+      background: var(--surface);
+    }
+    main {
+      max-width: 1080px;
+      margin: 0 auto 4rem;
+      padding: 0 1rem;
+    }
+    .recipe-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    }
+    .recipe-header {
+      display: flex;
+      gap: 1.25rem;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.15rem;
+      margin-bottom: 1.15rem;
+    }
+    .dish-portrait {
+      width: 124px;
+      height: 124px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      background-repeat: no-repeat;
+      background-size: 300% 300%;
+      background-color: #efeae2;
+      cursor: zoom-in;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+    .dish-placeholder {
+      width: 124px;
+      height: 124px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      border: 2px dashed var(--border);
+      background: #f4efe6;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 0.75rem;
+      padding: 0.5rem;
+    }
+    .header-meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .category-pill {
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+    .recipe-header h2 {
+      margin: 0 0 0.35rem;
+      font-family: Georgia, serif;
+      font-size: 1.38rem;
+      line-height: 1.25;
+    }
+    .specs {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .glaze-tag {
+      background: #f2ede4;
+      color: var(--slate);
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+    .scaler {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.65rem;
+      font-size: 0.82rem;
+    }
+    .scale-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .scale-btn.active {
+      background: var(--slate);
+      color: #fff;
+      border-color: var(--slate);
+    }
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 1.5rem;
+    }
+    @media (max-width: 720px) {
+      .recipe-header { flex-direction: column; align-items: flex-start; }
+      .dish-portrait, .dish-placeholder { width: 150px; height: 150px; }
+      .recipe-grid { grid-template-columns: 1fr; }
+    }
+    h3 {
+      margin: 0 0 0.6rem;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--slate);
+    }
+    ul.ingredients {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    ul.ingredients li {
+      padding: 0.35rem 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.92rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      cursor: pointer;
+    }
+    ul.ingredients li.checked {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+    .gram-val {
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    ol.steps {
+      padding-left: 1.25rem;
+      margin: 0;
+    }
+    ol.steps li {
+      padding: 0.45rem 0.6rem;
+      margin-bottom: 0.45rem;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    ol.steps li.active-step {
+      background: var(--highlight);
+      border-left: 3px solid var(--accent);
+    }
+    .guide-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 18, 16, 0.82);
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 1rem;
+    }
+    .modal.open { display: flex; }
+    .modal-card {
+      background: var(--surface);
+      padding: 1.25rem;
+      border-radius: 14px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+    }
+    .modal-portrait {
+      width: 320px;
+      height: 320px;
+      margin: 0 auto 0.85rem;
+      border-radius: 12px;
+      background-repeat: no-repeat;
+      background-size: 300% 300%;
+      border: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Master Collection</h1>
+    <p>26 Gram-Weight Recipes &bull; Calibrated for Gaggenau 400 Series &amp; Ooni Koda 2 &bull; Heath Ceramics Edition</p>
+  </header>
+
+  <div class="toolbar">
+    <div class="tabs" id="categoryTabs">
+      <button class="tab-btn active" data-cat="All">All (26)</button>
+      <button class="tab-btn" data-cat="Swedish Classics & Fika">Swedish Classics &amp; Fika (9)</button>
+      <button class="tab-btn" data-cat="Confectionery, Breads & Pizza">Breads &amp; Pizza (4)</button>
+      <button class="tab-btn" data-cat="Savory Husmanskost & Spreads">Savory &amp; Spreads (13)</button>
+      <button class="tab-btn" data-cat="Guides">Austin Sourcing &amp; 5-Day Julbord</button>
+    </div>
+    <input type="search" id="searchInput" class="search-box" placeholder="Search recipes or ingredients..." />
+  </div>
+
+  <main id="app"></main>
+
+  <div class="modal" id="zoomModal" onclick="this.classList.remove('open')">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-portrait" id="modalPortrait"></div>
+      <strong id="modalTitle"></strong>
+      <p id="modalGlaze" style="color: var(--muted); font-size: 0.85rem; margin: 0.35rem 0 0.85rem;"></p>
+      <button class="tab-btn active" onclick="document.getElementById('zoomModal').classList.remove('open')">Close</button>
+    </div>
+  </div>
+
+  <script>
+    let DATA = null;
+    let activeCategory = "All";
+    let searchQuery = "";
+    const scales = {};
+
+    async function init() {
+      const res = await fetch("recipes.json");
+      DATA = await res.json();
+      render();
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.cat;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      searchQuery = e.target.value.toLowerCase().trim();
+      render();
+    });
+
+    function formatAmount(grams, scale) {
+      if (grams == null) return "";
+      const val = Math.round(grams * scale * 10) / 10;
+      return `${val} g`;
+    }
+
+    function openZoom(id) {
+      const recipe = DATA.recipes.find(x => x.id === id);
+      if (!recipe || !recipe.gridPos) return;
+      const [col, row] = recipe.gridPos;
+      const mp = document.getElementById("modalPortrait");
+      mp.style.backgroundImage = `url('${recipe.image}')`;
+      mp.style.backgroundPosition = `${col * 50}% ${row * 50}%`;
+      document.getElementById("modalTitle").textContent = `${recipe.id}. ${recipe.title}`;
+      document.getElementById("modalGlaze").textContent = `Plating: ${recipe.glaze}`;
+      document.getElementById("zoomModal").classList.add("open");
+    }
+
+    function render() {
+      const app = document.getElementById("app");
+      if (!DATA) return;
+
+      if (activeCategory === "Guides") {
+        app.innerHTML = `
+          <div class="guide-section">
+            <h2>Austin Specialty Ingredient Sourcing Guide</h2>
+            <ul>${DATA.austinSourcing.map(s => `<li><strong>${s.store}:</strong> ${s.items}</li>`).join("")}</ul>
+          </div>
+          <div class="guide-section">
+            <h2>5-Day Julbord Master Prep Timeline</h2>
+            <ul>${DATA.julbordPlan.map(d => `<li><strong>${d.day}:</strong> ${d.tasks}</li>`).join("")}</ul>
+          </div>
+        `;
+        return;
+      }
+
+      const filtered = DATA.recipes.filter(r => {
+        const matchCat = activeCategory === "All" || r.category === activeCategory;
+        const matchSearch = !searchQuery ||
+          r.title.toLowerCase().includes(searchQuery) ||
+          r.ingredients.some(i => i.item.toLowerCase().includes(searchQuery));
+        return matchCat && matchSearch;
+      });
+
+      app.innerHTML = filtered.map(r => {
+        const scale = scales[r.id] || 1;
+        let portraitHtml = "";
+        if (r.gridPos && r.gridPos.length === 2) {
+          const [col, row] = r.gridPos;
+          const bgPos = `${col * 50}% ${row * 50}%`;
+          portraitHtml = `<div class="dish-portrait" title="Click to enlarge Heath Ceramics plating portrait" style="background-image: url('${r.image}'); background-position: ${bgPos};" onclick="openZoom(${r.id})"></div>`;
+        } else {
+          portraitHtml = `<div class="dish-placeholder">${r.glaze}<br/>(Add part3.png)</div>`;
+        }
+        return `
+          <article class="recipe-card">
+            <div class="recipe-header">
+              ${portraitHtml}
+              <div class="header-meta">
+                <span class="category-pill">${r.category} &bull; #${r.id}</span>
+                <h2>${r.title}</h2>
+                <div class="specs">
+                  <span><strong>Yield:</strong> ${r.yield}</span>
+                  <span><strong>Hardware:</strong> ${r.equipment}</span>
+                  <span class="glaze-tag">Heath Glaze: ${r.glaze}</span>
+                </div>
+                <div class="scaler">
+                  <span>Batch Scale:</span>
+                  ${[0.5, 1, 1.5, 2].map(s => `<button class="scale-btn ${scale === s ? "active" : ""}" onclick="scales[${r.id}] = ${s}; render();">${s}&times;</button>`).join("")}
+                </div>
+              </div>
+            </div>
+            <div class="recipe-grid">
+              <div>
+                <h3>Ingredients</h3>
+                <ul class="ingredients">
+                  ${r.ingredients.map(ing => `<li onclick="this.classList.toggle('checked')"><span class="gram-val">${formatAmount(ing.grams, scale)}</span> <span>${ing.item}</span></li>`).join("")}
+                </ul>
+              </div>
+              <div>
+                <h3>Method</h3>
+                <ol class="steps">
+                  ${r.steps.map(st => `<li onclick="this.classList.toggle('active-step')">${st}</li>`).join("")}
+                </ol>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    init();
+  </script>
+</body>
+</html>
